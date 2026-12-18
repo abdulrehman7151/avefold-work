@@ -1,0 +1,86 @@
+﻿<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171916">
+  <meta name="description" content="Abdul Rehman — Full Stack Web Developer. Building for the web with React, Node.js and TypeScript.">
+  <title>Abdul Rehman — Full Stack Web Developer</title>
+  <style>
+    :root{color-scheme:dark;--paper:#171916;--ink:#f1f0e8;--muted:#a4a69c;--line:#464941;--accent:#c9ff38;--panel:#20221e;--accent-ink:#171916;--display:"Arial Narrow","Roboto Condensed",Impact,sans-serif;--body:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"SFMono-Regular",Consolas,monospace;--content:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    [data-theme="light"]{color-scheme:light;--paper:#f1efe6;--ink:#1b1d19;--muted:#62655d;--line:#b8b9ae;--accent:#648900;--panel:#e7e5db;--accent-ink:#171916}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);transition:background .25s,color .25s}a{color:inherit}.topline{height:9px;background:var(--accent)}.shell{width:min(1440px,100% - 88px);margin:auto}img,svg{max-width:100%}main,section{min-width:0}
+    header{min-height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.04em;text-decoration:none}.brand-mark{width:35px;height:35px;display:grid;place-items:center;border:1px solid var(--ink);font:700 14px var(--mono);letter-spacing:-.12em}nav{display:flex;align-items:center;gap:clamp(20px,4vw,54px)}nav a,.theme-button{font:11px var(--mono);text-transform:uppercase;letter-spacing:.1em;text-decoration:none}nav a:hover{color:var(--accent)}.theme-button{display:flex;align-items:center;gap:9px;color:var(--ink);background:none;border:1px solid var(--line);padding:10px 12px;cursor:pointer}.theme-button:hover{border-color:var(--accent)}.theme-dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+    main{padding-top:22px}.eyebrow{color:var(--muted);font:11px var(--mono);letter-spacing:.12em;text-transform:uppercase}.hero{display:grid;grid-template-columns:minmax(0,1fr) 245px;gap:40px;align-items:end;padding:clamp(68px,11vw,145px) 0 68px;border-bottom:1px solid var(--line);position:relative}.hero-copy{min-width:0}.hero h1{margin:25px 0 22px;font:900 clamp(76px,13.3vw,184px)/.76 var(--display);letter-spacing:-.075em;text-transform:uppercase}.hero h1 span{display:block;white-space:nowrap}.hero h1 .last{color:var(--accent)}.hero-bottom{display:flex;gap:30px;align-items:flex-start;margin-top:37px}.role{flex:0 0 220px;border-left:3px solid var(--accent);padding:2px 0 2px 14px;font-size:15px;font-weight:650;line-height:1.45}.intro{max-width:435px;margin:0;color:var(--muted);font-family:var(--content);font-size:14px;line-height:1.8}.hero-aside{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;border-left:1px solid var(--line);padding-left:22px}.index{font:11px var(--mono);color:var(--muted)}.index strong{display:block;color:var(--accent);font-size:34px;font-weight:500;margin-top:10px}.monogram{font:900 clamp(92px,14vw,180px)/.8 var(--display);color:transparent;-webkit-text-stroke:1px var(--line);letter-spacing:-.1em;text-align:right;user-select:none}.scroll-cue{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase}.scroll-cue b{color:var(--accent);font-size:18px;font-weight:400}
+    .skills{display:grid;grid-template-columns:1fr 2.2fr;border-bottom:1px solid var(--line)}.skills-heading{padding:31px 24px 31px 0;border-right:1px solid var(--line)}.skills-heading h2{margin:12px 0 0;font:700 24px/1 var(--display);letter-spacing:-.03em;text-transform:uppercase}.skill-list{display:grid;grid-template-columns:repeat(3,1fr)}.skill{min-height:120px;display:flex;flex-direction:column;justify-content:space-between;padding:24px clamp(14px,3vw,38px);border-right:1px solid var(--line);transition:background .2s}.skill:last-child{border:0}.skill small{font:10px var(--mono);color:var(--muted)}.skill strong{font:750 clamp(19px,2.5vw,32px)/1 var(--display);letter-spacing:-.03em;text-transform:uppercase;transition:color .2s}.skill:hover{background:var(--panel)}.skill:hover strong{color:var(--accent)}.bottom-rule{display:flex;justify-content:space-between;padding:15px 0 30px;color:var(--muted);font:10px var(--mono);letter-spacing:.09em;text-transform:uppercase}
+    .brand-mark,.theme-button,nav a{transition:border-color .2s,color .2s,transform .2s}.brand:hover .brand-mark{border-color:var(--accent);color:var(--accent);transform:rotate(-6deg)}nav a:hover{transform:translateY(-2px)}.contact{display:flex;align-items:center;gap:12px}.copy-button{display:inline-flex;align-items:center;gap:10px;padding:13px 16px;background:var(--accent);color:var(--accent-ink);border:1px solid var(--accent);font:700 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;transition:transform .2s,box-shadow .2s}.copy-button:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--line)}.copy-button:focus-visible,.theme-button:focus-visible,nav a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.copy-status{min-width:90px;color:var(--muted);font:10px var(--mono);text-transform:uppercase}.bottom-rule{display:flex;justify-content:space-between;padding:15px 0 30px;color:var(--muted);font:10px var(--mono);letter-spacing:.09em;text-transform:uppercase}
+    .contact{min-height:112px;padding:24px 0;border-bottom:1px solid var(--line);position:relative}.contact::before{content:"SAY HELLO";position:absolute;right:0;top:50%;transform:translateY(-50%);color:var(--line);font:700 clamp(22px,4vw,48px)/1 var(--display);letter-spacing:-.04em;pointer-events:none}.contact>*{position:relative}.contact .copy-status:empty{display:none}
+    @media(max-width:760px){.shell{width:calc(100% - 40px);max-width:600px}header{min-height:68px;gap:12px}.brand{gap:9px;font-size:14px;white-space:nowrap}.brand-mark{width:32px;height:32px}nav{gap:12px}nav a{display:inline-flex;font-size:10px}.theme-button{padding:9px 10px;font-size:10px;white-space:nowrap}.hero{grid-template-columns:1fr;gap:22px;padding:82px 0 38px}.hero-copy{min-width:0}.hero .eyebrow{max-width:calc(100% - 100px);font-size:9px;line-height:1.7}.hero h1{font-size:clamp(64px,16.4vw,112px);line-height:.82;letter-spacing:-.07em;margin:23px 0}.hero h1 span{white-space:normal}.hero-aside{position:absolute;top:17px;right:0;bottom:auto;align-self:auto;display:block;border:0;padding:0}.hero-aside .monogram,.hero-aside .scroll-cue{display:none}.hero-aside .index{text-align:right;font-size:9px}.hero-aside .index strong{display:block;font-size:15px;margin:3px 0 0}.hero-bottom{gap:20px;flex-direction:row;align-items:stretch;margin-top:30px}.role{flex:0 0 145px;font-size:14px}.intro{font-size:13px;line-height:1.7}.skills{grid-template-columns:1fr}.skills-heading{border:0;border-bottom:1px solid var(--line);padding:22px 0}.skill-list{grid-template-columns:repeat(3,minmax(0,1fr))}.skill{min-width:0;min-height:104px;padding:16px 12px}.skill small{font-size:8px;letter-spacing:-.02em}.skill strong{font-size:clamp(16px,4.5vw,24px);overflow-wrap:anywhere}.contact{min-height:94px;padding:20px 0}.copy-button{min-height:46px}.bottom-rule{gap:14px;font-size:8px;line-height:1.6}.bottom-rule span:last-child{text-align:right}}
+    @media(max-width:480px){.shell{width:calc(100% - 32px)}header{min-height:64px}.brand{font-size:12px;gap:7px}.brand-mark{width:29px;height:29px;font-size:12px}nav{gap:8px}nav a{font-size:9px;letter-spacing:.04em}.theme-button{gap:6px;padding:8px;font-size:9px;letter-spacing:.04em}.hero{padding-top:76px}.hero .eyebrow{max-width:calc(100% - 74px);font-size:8px}.hero h1{font-size:clamp(60px,16vw,78px);margin:22px 0}.hero-bottom{flex-direction:column;gap:17px;margin-top:26px}.role{flex:initial;width:max-content;max-width:100%}.intro{max-width:34em}.skills-heading h2{font-size:22px}.skill-list{grid-template-columns:1fr}.skill{min-height:78px;flex-direction:row;align-items:center;gap:8px;padding:15px 4px;border-right:0;border-bottom:1px solid var(--line)}.skill:last-child{border-bottom:0}.skill small{font-size:9px}.skill strong{font-size:24px}.contact{min-height:84px}.copy-button{padding:12px;font-size:10px}.copy-status{min-width:0;font-size:9px}.bottom-rule{align-items:flex-start;font-size:7px;letter-spacing:.04em}}
+    @media(max-width:350px){.brand>span:last-child{display:none}nav{gap:6px}.hero h1{font-size:58px}.hero-aside .index{font-size:8px}.hero-aside .index strong{font-size:13px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <div class="topline" aria-hidden="true"></div>
+  <div class="shell">
+    <header>
+      <a class="brand" href="#top" aria-label="Abdul Rehman, home"><span class="brand-mark">AR</span><span>ABDUL REHMAN</span></a>
+      <nav aria-label="Main navigation"><a href="#top">Profile</a><a href="#skills">Stack</a><button class="theme-button" id="themeToggle" type="button" aria-label="Switch to light theme"><span class="theme-dot"></span><span id="themeLabel">Dark mode</span></button></nav>
+    </header>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy"><div class="eyebrow">Independent developer <span aria-hidden="true">/</span> Available for good work</div><h1 id="hero-title"><span>Abdul</span><span class="last">Rehman<span aria-hidden="true">.</span></span></h1><div class="hero-bottom"><div class="role">Full Stack<br>Web Developer</div><p class="intro">I build for the web, from thoughtful interfaces to the systems that power them. Focused on clarity, craft, and the details in between.</p></div></div>
+        <aside class="hero-aside" aria-hidden="true"><div class="index">PERSONAL SITE<strong>01—03</strong></div><div class="monogram">AR</div><div class="scroll-cue">Scroll to explore <b>↓</b></div></aside>
+      </section>
+      <section class="contact" id="contact" aria-label="Contact Abdul Rehman"><button class="copy-button" id="copyEmail" type="button">Copy email <span aria-hidden="true">↗</span></button><span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span></section>
+      <section class="skills" id="skills" aria-labelledby="skills-title"><div class="skills-heading"><div class="eyebrow">Tools I reach for</div><h2 id="skills-title">Core stack</h2></div><div class="skill-list"><div class="skill"><small>01 / INTERFACE</small><strong>React</strong></div><div class="skill"><small>02 / BACK END</small><strong>Node.js</strong></div><div class="skill"><small>03 / LANGUAGE</small><strong>TypeScript</strong></div></div></section>
+      <div class="bottom-rule"><span>Designed with intent</span><span>Abdul Rehman&nbsp; / &nbsp;2026</span></div>
+    </main>
+  </div>
+  <script>
+    const root = document.documentElement;
+    const toggle = document.getElementById('themeToggle');
+    const label = document.getElementById('themeLabel');
+    const themeColor = document.querySelector('meta[name="theme-color"]');
+    let savedTheme = null;
+    try { savedTheme = localStorage.getItem('abdul-theme'); } catch { /* Storage can be unavailable in restricted contexts. */ }
+    if (savedTheme === 'dark' || savedTheme === 'light') root.dataset.theme = savedTheme;
+    function syncThemeControl() {
+      const theme = root.dataset.theme;
+      label.textContent = theme === 'dark' ? 'Dark mode' : 'Light mode';
+      toggle.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`);
+      themeColor.content = theme === 'dark' ? '#171916' : '#f1efe6';
+    }
+    syncThemeControl();
+    toggle.addEventListener('click', () => {
+      const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = next;
+      try { localStorage.setItem('abdul-theme', next); } catch { /* The toggle still works for this page view. */ }
+      syncThemeControl();
+    });
+    const copyButton = document.getElementById('copyEmail');
+    const copyStatus = document.getElementById('copyStatus');
+    const email = 'hello@example.com'; // Replace with Abdul's email address.
+    let statusTimer;
+    copyButton.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(email);
+        copyStatus.textContent = 'Email copied';
+      } catch {
+        const helper = document.createElement('textarea');
+        helper.value = email;
+        helper.style.position = 'fixed';
+        helper.style.opacity = '0';
+        document.body.append(helper);
+        helper.select();
+        const copied = document.execCommand('copy');
+        helper.remove();
+        copyStatus.textContent = copied ? 'Email copied' : 'Copy unavailable';
+      }
+      clearTimeout(statusTimer);
+      statusTimer = setTimeout(() => { copyStatus.textContent = ''; }, 2200);
+    });
+  </script>
+</body>
+</html>
